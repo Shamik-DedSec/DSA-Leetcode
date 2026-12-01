@@ -1,8 +1,7 @@
 void fun(int i,int j,vector<vector<char>>& grid){
-    int n=grid.size();
-    int m=grid[0].size();
+    int n=grid.size(),m=grid[0].size();
 
-    if(i<0||i>=n||j<0||j>=m||grid[i][j]=='0') return;
+    if(i<0||j<0||i>=n||j>=m||grid[i][j]=='0') return;
 
     grid[i][j]='0';
 
@@ -15,8 +14,7 @@ void fun(int i,int j,vector<vector<char>>& grid){
 class Solution {
 public:
     int numIslands(vector<vector<char>>& grid){
-        int n=grid.size();
-        int m=grid[0].size();
+        int n=grid.size(),m=grid[0].size();
         int ans=0;
 
         for(int i=0;i<n;i++){
